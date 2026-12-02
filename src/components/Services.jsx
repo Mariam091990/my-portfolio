@@ -7,8 +7,6 @@ import {
 } from "lucide-react";
 
 const Services = () => {
-
-    
     return (
         <section
             id="services"
@@ -61,11 +59,11 @@ const Services = () => {
                                     delay: index * 0.12,
                                 }}
                                 whileHover={{ y: -8 }}
-                                className="group flex flex-col rounded-2xl border border-border bg-surface p-7 transition-all duration-300 hover:shadow-xl w-full sm:w-[calc(50%-12px)] xl:w-[calc(25%-18px)]"
+                                className="group flex w-full flex-col rounded-2xl border border-border bg-surface p-6 transition-all duration-300 hover:shadow-xl sm:w-[calc(50%-12px)] xl:w-[calc(33.333%-16px)]"
                             >
 
                                 {/* Number and Icon */}
-                                <div className="mb-8 flex items-center justify-between">
+                                <div className="mb-6 flex items-center justify-between">
                                     <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-background text-accent transition-all duration-300 group-hover:bg-primary group-hover:text-white">
                                         <Icon size={27} />
                                     </div>
@@ -76,12 +74,12 @@ const Services = () => {
                                 </div>
 
                                 {/* Title */}
-                                <h3 className="mb-4 text-xl font-bold leading-snug text-primary transition-colors group-hover:text-accent">
+                                <h3 className="mb-3 text-xl font-bold leading-snug text-primary transition-colors group-hover:text-accent">
                                     {service.title}
                                 </h3>
 
                                 {/* Description */}
-                                <p className="mb-6 flex-1 text-sm leading-7 text-secondary">
+                                <p className="mb-5 flex-1 text-sm leading-7 text-secondary">
                                     {service.description}
                                 </p>
 
@@ -104,8 +102,13 @@ const Services = () => {
                                 </div>
 
                                 {/* Bottom Indicator */}
-                                <div className="mt-6 flex items-center justify-between text-sm font-semibold text-accent">
-                                    <span>Development Service</span>
+                                <div className="mt-5 flex items-center justify-between text-sm font-semibold text-accent">
+                                    <span>
+                                        {service.id === 5
+                                            ? "Engineering Service"
+                                            : "Development Service"}
+                                    </span>
+
                                     <ArrowUpRight
                                         size={18}
                                         className="transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
